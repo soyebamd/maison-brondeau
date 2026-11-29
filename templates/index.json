@@ -317,6 +317,7 @@
       "blocks": {
         "ai_gen_block_4cf61fd_QTKGwU": {
           "type": "ai_gen_block_4cf61fd",
+          "disabled": true,
           "settings": {
             "popup_image": "shopify://shop_images/10_3ee4ee43-507a-4c5d-aba0-d829b2af0d83.png",
             "image_link": "shopify://pages/tastings-events",
