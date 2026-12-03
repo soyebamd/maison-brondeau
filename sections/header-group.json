@@ -16,6 +16,7 @@
       "blocks": {
         "announcement_8q4YgH": {
           "type": "announcement",
+          "disabled": true,
           "settings": {
             "text": "CYBER MONDAY SALE - 11/30 - Applied at Checkout!",
             "link": ""

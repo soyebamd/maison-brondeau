@@ -285,7 +285,7 @@
           "type": "ai_gen_block_521eaf2",
           "settings": {
             "title": "FREE Tasting: Thursday, 12/3",
-            "message": "TUESDAY 12/3, 5-7pm: Join us for a FREE TASTING with Demiene Estates, including Heitz Cellars, Inkgrade Cellars, and more amazing Californian wines! (Plus, a bonus Chablis if you're looking for a fresh white wine)!",
+            "message": "TUESDAY 12/3, 5-7pm: Join us for a FREE TASTING with Demiene Estates, including Heitz Cellars, Inkgrade Cellars, and more amazing Californian wines! (Plus, a bonus Chablis if you're looking for a fresh white wine.)",
             "hours_text": "Looking for other in-store events?<br>\n<a href=\"/apps/events/calendar\"> Click here to view our events calendar!</a>",
             "auto_show": true,
             "delay": 2,
