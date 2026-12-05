@@ -283,6 +283,7 @@
       "blocks": {
         "ai_gen_block_521eaf2_hzFKqw": {
           "type": "ai_gen_block_521eaf2",
+          "disabled": true,
           "settings": {
             "title": "FREE Tasting: Thursday, 12/3",
             "message": "TUESDAY 12/3, 5-7pm: Join us for a FREE TASTING with Demiene Estates, including Heitz Cellars, Inkgrade Cellars, and more amazing Californian wines! (Plus, a bonus Chablis if you're looking for a fresh white wine.)",
@@ -317,7 +318,6 @@
       "blocks": {
         "ai_gen_block_4cf61fd_QTKGwU": {
           "type": "ai_gen_block_4cf61fd",
-          "disabled": true,
           "settings": {
             "popup_image": "shopify://shop_images/MB_Holiday_Party_Instagram_Sized.png",
             "image_link": "shopify://pages/tastings-events",
