@@ -284,8 +284,8 @@
         "ai_gen_block_521eaf2_hzFKqw": {
           "type": "ai_gen_block_521eaf2",
           "settings": {
-            "title": "FREE Tasting: TUESDAY, 12/22",
-            "message": "TUESDAY 12/22, 5-7pm: Join us for a FREE TASTING with the MB Team! We'll be extra festive as we gear up for the holidays! Join us to find some last-minute gifts and try a little mulled wine!",
+            "title": "FREE Tasting: New Year's Eve!",
+            "message": "THURSDAY 12/31, All Day: Join us for a glass of bubbly whenever you come in! We won't have a dedicated tasting table, but all the way up until closing we'll have a bottle of something effervescent to sample and celebrate with!",
             "hours_text": "Looking for other in-store events?<br>\n<a href=\"/apps/events/calendar\"> Click here to view our events calendar!</a>",
             "auto_show": true,
             "delay": 2,
@@ -340,6 +340,7 @@
       "block_order": [
         "ai_gen_block_4cf61fd_QTKGwU"
       ],
+      "disabled": true,
       "name": "Popup Image",
       "settings": {}
     },
