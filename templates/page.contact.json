@@ -205,37 +205,44 @@
         "padding_bottom": 0
       }
     },
-    "rich_text_MWTX9x": {
-      "type": "rich-text",
+    "image_with_text_cQeX8m": {
+      "type": "image-with-text",
       "blocks": {
-        "heading_WMNKxM": {
+        "heading_gU6aNy": {
           "type": "heading",
           "settings": {
             "heading": "Garage Parking Available",
-            "heading_size": "h2"
+            "heading_size": "h1"
           }
         },
-        "text_i6FcmY": {
+        "text_mFEV9Q": {
           "type": "text",
           "settings": {
-            "text": "<p>The City Square parking garage entrance is on S.Lexington Street for the Arcade Shops.</p><p> <em>Please bring in your parking ticket for validation!</em></p>",
-            "heading_caption": "",
-            "text_size_1": "s-small"
+            "text": "<p>The City Square parking garage entrance is located on S.Lexington Street for the Arcade Shops.&nbsp;</p><p><em>Please bring in your parking ticket for validation!</em></p>",
+            "text_style": "body"
           }
         }
       },
       "block_order": [
-        "heading_WMNKxM",
-        "text_i6FcmY"
+        "heading_gU6aNy",
+        "text_mFEV9Q"
       ],
-      "name": "t:sections.rich-text.presets.name",
+      "name": "t:sections.image-with-text.presets.name",
       "settings": {
-        "desktop_content_position": "center",
-        "content_alignment": "center",
+        "custom_style": true,
+        "image": "shopify://shop_images/Parking_2.png",
+        "height": "adapt",
+        "desktop_image_width": "medium",
+        "layout": "text_first",
+        "desktop_content_position": "top",
+        "desktop_content_alignment": "center",
+        "content_layout": "no-overlap",
+        "section_color_scheme": "",
         "color_scheme": "",
-        "full_width": true,
-        "padding_top": 40,
-        "padding_bottom": 52
+        "image_behavior": "none",
+        "mobile_content_alignment": "left",
+        "padding_top": 36,
+        "padding_bottom": 36
       }
     }
   },
@@ -245,6 +252,6 @@
     "main",
     "174801135714e6c379",
     "image_width_contact_Bmd6ne",
-    "rich_text_MWTX9x"
+    "image_with_text_cQeX8m"
   ]
 }
